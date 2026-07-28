@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite">
+<listeners>
+<listener class-name="com.meena.automation.test.listeners.TestListener"></listener>
+</listeners>
+
+  <test name="UI Tests">
+        <classes>
+       	    
+       		<class name="com.meena.automation.test.ui.LoginTest"></class>
+       	    <class name="com.meena.automation.test.ui.SearchProductTest"></class>
+            <class name="com.meena.automation.test.ui.CheckoutTest"/>
+       	    <class name="com.meena.automation.test.ui.CartTest"></class>
+       	    <class name="com.meena.automation.test.ui.PaymentTest"></class>
+        </classes>
+    </test>
+
+</suite>
